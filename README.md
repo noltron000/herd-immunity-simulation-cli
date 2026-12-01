@@ -1,3 +1,5 @@
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
+
 # Herd Immunity Simulation
 This project simulates *Herd Immunity*, modeling how a virus moves through a population where some (but not all) of a population is vaccinated against the virus.
 
